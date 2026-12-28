@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PWSAFETY gestão de SMS</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="description" content="PWSAFETY: gestão de SMS num arquivo só. Indicadores pela NBR 14280, PT, Bow Tie, Curva de Bradley, app de campo e relatório do cliente. Feito por técnico de segurança com mais de 20 anos em SST.">
+<meta property="og:title" content="PWSAFETY · Gestão de SMS num arquivo só">
+<meta property="og:description" content="Indicadores, PT, Bow Tie, Curva de Bradley, app de campo e relatório do cliente, sem servidor e sem nuvem.">
+<meta property="og:image" content="compartilhar.jpg"><meta property="og:type" content="website"><meta name="theme-color" content="#f5ad1b">
+<meta name="claude:search" content="Site de apresentação da PWSAFETY, que oferece sistemas de gestão de Saúde, Segurança e Meio Ambiente (SMS) que funcionam sem internet. Mostra telas do Gestão de SMS, do app de campo e do Plano de Ação IOGP, um vídeo de demonstração e o contato por e-mail. Visual grafite com amarelo de segurança e faixa zebrada.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#b9c3c8;--pn:#f6f8f9;--pn2:#ffffff;--ink:#052a3a;--mut:#263c42;--am:#007a35;--vd:#00923f;--ln:rgba(5,42,58,.18)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:repeating-linear-gradient(-45deg,rgba(5,42,58,.055) 0 22px,transparent 22px 44px),radial-gradient(1200px 700px at 85% -10%,rgba(255,255,255,.35),transparent 60%),linear-gradient(160deg,#ffd21f,#f5ad1b 60%,#f0a20f);color:var(--ink);font:17px/1.6 Barlow,'Segoe UI',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Barlow Condensed',Bahnschrift,'Arial Narrow',sans-serif;line-height:1.05;margin:0;font-weight:700}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:28px}
+p{margin:0}a{color:var(--am)}
+img,video{max-width:100%;height:auto;display:block}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.zebra{height:8px;background:linear-gradient(90deg,#9e2575 0 20%,#298ccd 20% 40%,#f05a28 40% 60%,#f5ad1b 60% 80%,#00923f 80% 100%)}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:50;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.18) 50%,transparent 58%);background-size:260% 100%;mix-blend-mode:soft-light;animation:brilho 11s ease-in-out infinite}
+@keyframes brilho{0%{background-position:130% 0}60%,100%{background-position:-30% 0}}
+.placa{background:radial-gradient(circle at 12px 12px,#9aa6ac 0 2.4px,#e3e8ea 2.8px 3.6px,transparent 4px),radial-gradient(circle at calc(100% - 12px) 12px,#9aa6ac 0 2.4px,#e3e8ea 2.8px 3.6px,transparent 4px),radial-gradient(circle at 12px calc(100% - 12px),#9aa6ac 0 2.4px,#e3e8ea 2.8px 3.6px,transparent 4px),radial-gradient(circle at calc(100% - 12px) calc(100% - 12px),#9aa6ac 0 2.4px,#e3e8ea 2.8px 3.6px,transparent 4px),linear-gradient(180deg,#fdfefe,#f1f5f6);border:1px solid var(--ln);border-radius:14px;box-shadow:0 14px 30px rgba(5,42,58,.18)}
+.bt{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font:600 17px Barlow,sans-serif;text-decoration:none;border:2px solid var(--am);color:var(--am);background:none;cursor:pointer}
+.bt.p{background:#052a3a;color:#ffd21f;border-color:#052a3a}
+:focus-visible{outline:3px solid #7cc4ff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){body::after{display:none}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:rgba(238,242,243,.93);backdrop-filter:blur(6px);border-bottom:1px solid var(--ln)}
+header .in{display:flex;align-items:center;gap:22px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.mk{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 26px 'Barlow Condensed',sans-serif;margin-right:auto}
+.mk b{color:#00923f}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:var(--mut);text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{color:var(--ink)}
+</style>
+<header><div class="in">
+ <a class="mk" href="#topo" aria-label="PWSAFETY, início"><img src="logo.png" width="52" height="52" alt=""><span>PW<b>SAFETY</b></span></a>
+ <nav aria-label="Seções"><a href="#produtos">Produtos</a><a href="#quem">Quem faz</a><a href="#video">Vídeo</a><a href="#economia">Economia</a><a href="#planos">Planos</a><a href="#contato">Contato</a></nav>
+</div></header>
+
+<style>
+#topo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+#topo h1{font-size:clamp(36px,4.6vw,58px)}
+#topo .sub{color:var(--mut);font-size:19px;margin:20px 0 28px;max-width:34em}
+#topo .acoes{display:flex;gap:12px;flex-wrap:wrap}
+.tela{border-radius:10px;border:1px solid var(--ln);box-shadow:0 18px 40px rgba(5,42,58,.28);overflow:hidden;background:var(--pn)}
+.fatos{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px;color:var(--mut);font-size:15px}
+.fatos b{display:block;color:var(--ink);font:700 30px 'Barlow Condensed',sans-serif}
+@media(max-width:860px){#topo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="topo-band"><div class="in placa" id="topo" style="padding:clamp(22px,3vw,40px)">
+ <div>
+  <h1>Toda a gestão de SMS da obra num arquivo que abre sem internet</h1>
+  <p class="sub">Indicadores, permissões de trabalho, auditorias de campo, plano de ação e o relatório do cliente no mesmo sistema. Feito por técnico de segurança com mais de 20 anos em SST de grande porte, com a NBR 14280, as NRs e o IOGP como base.</p>
+  <div class="acoes"><a class="bt p" href="#contato">Pedir uma demonstração</a><a class="bt" href="#video">Ver o vídeo de 2 minutos</a></div>
+  <div class="fatos"><span><b>1 arquivo</b>abre no navegador, sem instalar</span><span><b>Sem servidor</b>os dados ficam no computador da empresa</span><span><b>Offline</b>funciona sem internet, no escritório e no campo</span></div>
+ </div>
+ <img class="tela" src="geral.webp" width="1600" height="1000" alt="Tela inicial do Gestão de SMS: Meu dia com desvios graves, equipamentos bloqueados, atividades paradas por risco e interferências entre permissões de trabalho">
+</div></section>
+<div class="zebra"></div>
+
+<style>
+#produtos .lead{color:var(--mut);margin-top:12px;max-width:46em}
+.pr{padding:clamp(18px,2.6vw,32px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(20px,4vw,52px);align-items:center;margin-top:clamp(36px,5vw,64px)}
+.pr:nth-of-type(even) .tela{order:-1}
+.pr p{color:var(--mut);margin:12px 0 16px}
+.pr ul{margin:0;padding-left:20px}.pr li{margin:6px 0}.pr li::marker{color:var(--am)}
+@media(max-width:860px){.pr{grid-template-columns:minmax(0,1fr)}.pr:nth-of-type(even) .tela{order:0}}
+</style>
+<section class="band" id="produtos"><div class="in">
+ <h2>Ferramentas que conversam entre si</h2>
+ <p class="lead">Cada um funciona sozinho. Juntos, o que o técnico registra no campo entra nos indicadores e no relatório do mês sem digitar de novo.</p>
+ <div id="lista-pr"></div>
+</div></section>
+
+<style>
+#como .in>h2{color:#052a3a}
+.passos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.ps{border-radius:12px;padding:24px;position:relative}
+.ps i{font:normal 700 44px 'Barlow Condensed',sans-serif;color:#007a35;display:block;line-height:1;margin-bottom:10px}
+.ps h3{font-size:23px;margin-bottom:8px}.ps p{color:var(--mut);font-size:16px}
+@media(max-width:960px){.passos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.passos{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<section class="band" id="quem"><div class="in">
+ <div class="placa quem"><div class="q-sel" aria-hidden="true"><b>20+</b><span>anos em SST</span></div>
+ <div><h2>Feito por quem vive SST há mais de duas décadas</h2>
+ <p class="lead">Cada tela do PWSAFETY carrega a experiência de Pedro William Maciel da Silva, técnico de segurança do trabalho com mais de 20 anos em operações de grande porte: estaleiro naval, desmantelamento de plataformas, reparo de navios e grandes indústrias.</p>
+ <ul class="q-l">
+  <li><b>Do campo para o sistema:</b> permissão de trabalho, espaço confinado (NR-33), trabalho em altura, içamento e docagem, com grandes equipes na frente de trabalho.</li>
+  <li><b>Investigação e indicadores:</b> classificação pela NBR 14280, investigação de acidentes, relatórios estatísticos mensais e relatórios para clientes exigentes.</li>
+  <li><b>Gestão de pessoas:</b> treinamentos, formação de CIPA, auditorias, apoio a perícias e apoio técnico à equipe de técnicos de segurança.</li>
+  <li><b>Tecnologia:</b> estudante de Engenharia de Software, transforma a rotina real de SMS em ferramentas que a equipe usa de verdade.</li></ul>
+ <p class="q-f">Não é um sistema feito por quem nunca pisou numa obra. É o jeito de trabalhar de quem fecha o mês de SMS há mais de 20 anos.</p></div></div>
+</div></section>
+<section class="band" id="como"><div class="in">
+ <h2>Como fica o mês de quem usa</h2>
+ <div class="passos" id="passos"></div>
+</div></section>
+
+<style>
+#video .in{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+#video p{color:var(--mut);margin-top:14px}
+@media(max-width:860px){#video .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="video"><div class="in">
+ <video class="tela" controls preload="metadata" poster="capa_video.webp" width="1920" height="1080"><source src="demonstracao.mp4" type="video/mp4">Seu navegador não reproduz o vídeo.</video>
+ <div class="placa" style="padding:26px"><h2>Veja o sistema funcionando</h2><p>Um minuto e quarenta e cinco segundos, narrado por duas vozes, com trilha original, passando pelo navio e pela roda de gestão, pelos painéis de indicadores, pelo Bow Tie, pela Curva de Bradley, pelo mapa das PTs, pelo app de campo e pelo relatório do cliente.</p><p>As telas usam um estaleiro fictício, com dados de demonstração.</p></div>
+</div></section>
+<div class="zebra"></div>
+
+<style>
+#base .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:32px}
+#base h3{font-size:24px;margin-bottom:8px;color:#007a35}#base .g>div{padding:24px}#base p{color:var(--mut)}
+@media(max-width:860px){#base .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="base"><div class="in">
+ <h2>Segurança dos dados e LGPD</h2>
+ <div class="g">
+  <div class="placa"><h3>Os dados não saem da empresa</h3><p>Acidentes, ASO e dados do RH ficam no computador de quem usa. Não há conta em nuvem nem servidor de terceiros guardando informação dos trabalhadores.</p></div>
+  <div class="placa"><h3>Abre onde a obra está</h3><p>No escritório da frente de trabalho, no dique ou no navio, sem depender de sinal. O app de campo guarda tudo e envia quando o técnico volta para a rede.</p></div>
+  <div class="placa"><h3>Sem projeto de TI para começar</h3><p>É um arquivo. Copia para o computador, abre no navegador e importa as planilhas que a equipe já usa: RH, controle de PT, treinamentos.</p></div>
+ </div>
+ <div class="placa lgpd"><h3>O que a TI da sua empresa vai querer saber</h3><ul>
+  <li><b>Onde ficam os dados:</b> no navegador do computador da empresa (IndexedDB). Nada é enviado para servidores da PWSAFETY ou de terceiros.</li>
+  <li><b>Dados pessoais e de saúde (LGPD, art. 11):</b> ASO, acidentes e afastamentos ficam sob controle da própria empresa, que continua sendo a controladora.</li>
+  <li><b>Cópia de segurança:</b> backup completo num arquivo, com lembrete automático, para guardar na rede da empresa.</li>
+  <li><b>Trilha de auditoria:</b> registro de quem alterou o quê e quando, com selo de autenticidade nos documentos.</li>
+  <li><b>Sem instalação:</b> não precisa de permissão de administrador nem de porta aberta no firewall.</li>
+  <li><b>Acessibilidade:</b> telas testadas com as regras WCAG 2.1 AA.</li></ul></div>
+</div></section>
+
+<style>
+#contato{background:#052a3a;color:#fff}#contato h2{color:#ffd21f}#contato p{color:#e6eef1}
+#contato h2{max-width:16em}
+#contato p{margin-top:14px;font-size:19px;max-width:38em}
+.em{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.em code{font:700 clamp(22px,3vw,30px) 'Barlow Condensed',sans-serif;background:#fff;color:#052a3a;padding:8px 16px;border-radius:8px}
+#contato .bt{border-color:#fff;color:#fff}#contato .bt.p{background:#ffd21f;color:#052a3a;border-color:#ffd21f}
+#ok{font-weight:600;min-height:1.6em}
+</style>
+
+<section class="band" id="economia"><div class="in">
+ <h2>Quanto tempo a sua equipe ganha</h2>
+ <p class="lead">Coloque os números da sua obra. A conta é uma estimativa e você ajusta a redução de tempo que acha realista.</p>
+ <div class="calc placa">
+  <div class="cin">
+   <label>Técnicos de segurança na equipe<input type="number" id="c-tec" min="1" value="3"></label>
+   <label>Horas por técnico, por mês, juntando planilhas e montando relatórios<input type="number" id="c-h" min="0" value="20"></label>
+   <label>Horas do coordenador para fechar o mês e o relatório do cliente<input type="number" id="c-hc" min="0" value="24"></label>
+   <label>Custo da hora com encargos (R$)<input type="number" id="c-v" min="0" value="55"></label>
+   <label>Redução de tempo esperada: <b id="c-rv">60%</b><input type="range" id="c-r" min="20" max="90" step="5" value="60"></label>
+  </div>
+  <div class="cout" aria-live="polite">
+   <div><span>Horas por mês de volta para o campo</span><b id="o-h">0</b></div>
+   <div><span>Economia por mês</span><b id="o-m">R$ 0</b></div>
+   <div><span>Economia por ano</span><b id="o-a">R$ 0</b></div>
+   <div class="ret"><span>O plano <strong id="o-pl">Profissional</strong> se paga em</span><b id="o-r">—</b></div>
+   <p class="hint">Estimativa simples: horas × custo da hora × redução escolhida. Não inclui ganhos com menos retrabalho, multas evitadas ou acidentes evitados.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="band" id="planos"><div class="in">
+ <h2>Planos</h2>
+ <p class="lead">Preço por empresa, sem cobrança por usuário. Implantação inclui importar o RH e os controles da equipe, configurar os projetos e treinar o time.</p>
+ <div class="pls">
+  <div class="placa pl"><h3>Essencial</h3><p class="preco">R$ 197<small>/mês</small></p><p class="pq">Até 100 trabalhadores · 1 projeto</p><ul><li>Indicadores e REM pela NBR 14280</li><li>Plano de ação com cobrança</li><li>App de campo para até 3 técnicos</li><li>Relatórios em PDF e Excel</li></ul><p class="im">Implantação: R$ 600 (uma vez, em até 3x)</p><a class="bt" href="https://wa.me/5553991394902?text=Ol%C3%A1%21%20Quero%20saber%20mais%20do%20plano%20Essencial%20do%20PWSAFETY." target="_blank" rel="noopener">Quero o Essencial no WhatsApp</a></div>
+  <div class="placa pl dest"><span class="sel">Mais escolhido</span><h3>Profissional</h3><p class="preco">R$ 490<small>/mês</small></p><p class="pq">Até 500 trabalhadores · até 5 projetos</p><ul><li>Tudo do Essencial</li><li>Bow Tie, Curva de Bradley, navio e roda</li><li>Controle de PT, mapa das PTs e SIMOPS</li><li>Relatório do cliente em PowerPoint</li><li>App de campo sem limite de técnicos</li></ul><p class="im">Implantação: R$ 1.500 (uma vez, em até 3x)</p><a class="bt p" href="https://wa.me/5553991394902?text=Ol%C3%A1%21%20Quero%20saber%20mais%20do%20plano%20Profissional%20do%20PWSAFETY." target="_blank" rel="noopener">Quero o Profissional no WhatsApp</a></div>
+  <div class="placa pl"><h3>Corporativo</h3><p class="preco">R$ 1.290<small>/mês</small></p><p class="pq">Projetos e trabalhadores sem limite</p><ul><li>Tudo do Profissional</li><li>Sistema com a marca da sua empresa</li><li>Ajustes nos relatórios do seu cliente</li><li>Suporte prioritário e treinamento a cada trimestre</li></ul><p class="im">Implantação: R$ 3.500 (uma vez, em até 3x)</p><a class="bt" href="https://wa.me/5553991394902?text=Ol%C3%A1%21%20Quero%20saber%20mais%20do%20plano%20Corporativo%20do%20PWSAFETY." target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+ </div>
+ <div class="extra placa"><b>Para começar sem risco:</b> 30 dias de teste com os dados da sua obra, sem pagar. <b>Preço de fundador:</b> as 10 primeiras empresas pagam 30% menos nos primeiros 12 meses. Pagando o ano à vista, 2 meses saem de graça. Plano de Ação IOGP 415 sozinho: R$ 690 por ano.</div>
+ <div class="placa porque"><h3>Por que esse preço</h3><ul>
+  <li><b>Abaixo do mercado:</b> sistemas de SST com preço publicado cobram de cerca de R$ 200 a R$ 2.700 por mês, e muitos cobram cada módulo à parte.</li>
+  <li><b>Tudo junto:</b> indicadores, PT, Bow Tie, Curva de Bradley, app de campo e relatório do cliente no mesmo plano.</li>
+  <li><b>Sem custo de nuvem:</b> roda no computador da empresa, então não há servidor para pagar e o preço fica menor.</li>
+  <li><b>Se paga com horas:</b> use a calculadora acima com os números da sua equipe.</li></ul></div>
+</div></section>
+<section class="band" id="contato"><div class="in">
+ <h2>Quer ver com os dados da sua obra?</h2>
+ <p>Mande um e-mail contando o tipo de operação, quantos trabalhadores e quais relatórios o cliente cobra. A demonstração é feita com a sua realidade, não com tela pronta.</p>
+ <div class="em"><a class="bt p" href="https://wa.me/5553991394902?text=Ol%C3%A1%21%20Quero%20ver%20o%20PWSAFETY%20com%20os%20dados%20da%20minha%20obra." target="_blank" rel="noopener">💬 WhatsApp (53) 99139-4902</a></div><div class="em"><code id="mail">pwsaffety@gmail.com</code><button class="bt p" id="copiar" type="button">Copiar e-mail</button><a class="bt" href="mailto:pwsaffety@gmail.com?subject=Demonstra%C3%A7%C3%A3o%20PWSAFETY">Abrir no e-mail</a></div>
+ <p id="ok" aria-live="polite"></p>
+</div></section>
+
+<style>
+footer{padding:26px max(5vw,16px);color:#052a3a;font-size:14px;background:rgba(238,242,243,.9)}
+footer .in{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+</style>
+<footer><div class="in"><span>PWSAFETY · soluções digitais em SMS</span><span>Todas as telas mostradas usam dados fictícios de demonstração.</span></div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PR=[
+ {t:'Gestão de SMS',d:'O painel de quem coordena a segurança. Junta os indicadores do mês, as ocorrências, os treinamentos e o plano de ação, e fecha o relatório do cliente.',img:'dsia.webp',alt:'Tela de ocorrências com boneco das partes do corpo atingidas e pirâmide de Bird',l:['Taxa de frequência e de gravidade calculadas pela NBR 14280','Boneco das partes do corpo atingidas, pirâmide de Bird e matriz de risco','Conferência dos dados antes de enviar, com nota de 0 a 100','Relatório do cliente em PowerPoint, com análise escrita e tendência de 12 meses','Assinatura no dedo em ata da CIPA, investigação, ficha de EPI e liberação de andaime']},
+ {t:'Abertura em navio ou roda',d:'A tela inicial mostra a situação de cada módulo num navio ou numa roda de gestão. Um clique no porão ou no setor abre os registros.',img:'roda.webp',alt:'Roda de gestão de SMS com doze módulos coloridos e o detalhe do módulo de acidentes',l:['Cada módulo com a sua cor: em dia, atenção ou ação imediata','Timão para trocar de projeto','A roda gira sozinha e pausa quando o mouse passa','Lista simples para quem prefere']},
+ {t:'Análise Bow Tie',d:'Cada evento perigoso com as causas, as barreiras de prevenção e mitigação e as consequências. A situação de cada barreira vem da verificação em campo.',img:'bowtie.webp',alt:'Diagrama Bow Tie da queda de carga no içamento com barreiras eficazes, parciais e que falharam',l:['Barreiras marcadas como eficaz, parcial ou que falhou','Clique na barreira e veja a última verificação e os desvios ligados a ela','Barreira que falhou já gera ação no Plano de Ação','Lista das barreiras que pedem atenção']},
+ {t:'Curva de Bradley',d:'Mostra em que estágio está a cultura de segurança da obra, de reativo a interdependente, com o próximo passo para subir.',img:'bradley.webp',alt:'Curva de Bradley com o índice de maturidade da cultura de segurança no estágio independente',l:['Índice calculado com os indicadores do próprio sistema','Composição clara: TF, pirâmide de Bird, observação, treinamento, prazos e investigação','Evolução mês a mês','Complementado pela pesquisa de percepção anônima']},
+ {t:'Controle de permissões de trabalho',d:'As PTs e PETs do dia num quadro só, cruzadas entre si e com o clima.',img:'mpt.webp',alt:'Mapa do estaleiro com as permissões de trabalho do dia, conflitos e zonas de risco',l:['Mapa das PTs com conflitos entre atividades e zonas de risco','Lições de acidentes anteriores aparecem ao abrir a PT','Bloqueio e etiquetagem com cadeados ativos','Alerta de vento e chuva para parar e retomar atividades']},
+ {t:'App de campo para os técnicos',d:'Roda no celular, sem sinal. O técnico registra na hora e os dados entram no sistema quando ele volta para a rede.',img:'campo.webp',alt:'Tela do app de campo com auditorias comportamentais, inspeções e envios do mês',l:['Auditoria comportamental, inspeções e checklists das NRs com foto','Leitura de QR Code de equipamentos e andaimes','Cor do quadrimestre na inspeção de equipamentos','Assinatura no dedo do emitente e do requisitante']},
+ {t:'Treinamentos',d:'Quem está apto para cada atividade, por função e por NR, com os vencimentos dos próximos meses.',img:'dtrn.webp',alt:'Painel de treinamentos com aptidão, conformidade por NR e matriz função por NR',l:['Matriz de treinamentos por função e NR','Conformidade por NR com meta','Vencidos bloqueiam a pessoa na PT','Horas de treinamento por projeto']},
+ {t:'Plano de ação IOGP 415',d:'As 165 perguntas do IOGP Report 415 já carregadas, com o que elaborar e o que evidenciar em cada uma.',img:'plano.webp',alt:'Painel do plano de ação IOGP com total de ações, críticas abertas, progresso e score',l:['Ondas de prazo D+15, D+30 e D+45 a partir do seu início','Score de SMS e gaps críticos por elemento','Vários projetos ao mesmo tempo','Exporta para Excel e faz cópia de segurança']}
+];
+document.getElementById('lista-pr').innerHTML=PR.map(p=>`<article class="pr placa"><div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><ul>${p.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><img class="tela" src="${p.img}" width="1600" height="1000" loading="lazy" alt="${esc(p.alt)}"></article>`).join('');
+const PS=[['Importa o que já existe','A planilha do RH, o controle de PT e os treinamentos entram do jeito que a equipe já preenche.'],['Os técnicos lançam no campo','Auditorias, inspeções e paradas por risco vão do celular para o sistema, com foto e local.'],['O sistema confere','Antes de fechar o mês, ele aponta número que não bate, prazo vencido e registro repetido.'],['O relatório sai pronto','O PowerPoint do cliente e o relatório estatístico saem com os números conferidos.']];
+document.getElementById('passos').innerHTML=PS.map(([t,d],i)=>`<div class="ps placa"><i aria-hidden="true">${i+1}</i><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('');
+document.getElementById('copiar').addEventListener('click',async()=>{ const ok=document.getElementById('ok'); try{ await navigator.clipboard.writeText('pwsaffety@gmail.com'); ok.textContent='E-mail copiado.'; }catch(e){ ok.textContent='Não deu para copiar aqui. O e-mail é pwsaffety@gmail.com.'; } });
+}
+</script>
+<style>
+#base .lgpd{margin-top:28px;padding:26px}#base .lgpd ul{margin:10px 0 0;padding-left:20px;display:grid;gap:8px;color:var(--mut)}#base .lgpd b{color:#052a3a}
+.lead{font-size:19px;max-width:40em;margin-top:10px;color:#1d333b}
+.calc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;padding:28px;margin-top:28px}
+.cin{display:grid;gap:16px}.cin label{display:grid;gap:6px;font-weight:600;color:#052a3a}.cin input[type=number]{font:600 18px Barlow,sans-serif;padding:10px 12px;border:2px solid rgba(5,42,58,.25);border-radius:8px;max-width:200px}
+.cin input[type=range]{accent-color:#007a35}
+.cout{display:grid;gap:12px;align-content:start}.cout>div{background:#052a3a;color:#fff;border-radius:12px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.cout>div span{font-size:15px;color:#d5e2e7}.cout>div b{font:800 28px 'Barlow Condensed',sans-serif;color:#ffd21f}.cout .ret{background:#006b2f}.cout .ret span{color:#fff}.cout .ret b{color:#fff}.cout .hint{font-size:14px;color:#263c42}
+.pls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:28px;align-items:stretch}
+.pl{padding:28px;display:flex;flex-direction:column;gap:10px;position:relative}.pl h3{font-size:26px}.pl .preco{font:800 44px 'Barlow Condensed',sans-serif;color:#052a3a}.pl .preco small{font-size:18px;font-weight:600;color:#263c42}
+.pl .pq{font-weight:700;color:#007a35}.pl ul{padding-left:20px;display:grid;gap:6px;color:#1d333b;flex:1}.pl .im{font-size:15px;color:#263c42}
+.pl.dest{outline:4px solid #052a3a}.pl .sel{position:absolute;top:-14px;left:24px;background:#052a3a;color:#ffd21f;font-weight:800;font-size:14px;padding:4px 12px;border-radius:999px}
+.extra{margin-top:20px;padding:18px 22px;color:#1d333b}.porque{margin-top:20px;padding:24px}.porque ul{padding-left:20px;display:grid;gap:8px;margin-top:8px;color:#1d333b}
+@media(max-width:900px){.calc,.pls{grid-template-columns:minmax(0,1fr)}}
+</style>
+<script>
+(()=>{ const $=i=>document.getElementById(i), R=v=>'R$ '+Math.round(v).toLocaleString('pt-BR');
+ const PL=[['Essencial',197,600],['Profissional',490,1500],['Corporativo',1290,3500]];
+ const conta=()=>{ const t=+$('c-tec').value||0, h=+$('c-h').value||0, hc=+$('c-hc').value||0, v=+$('c-v').value||0, r=(+$('c-r').value||0)/100;
+  $('c-rv').textContent=Math.round(r*100)+'%'; const hs=(t*h+hc)*r, m=hs*v; $('o-h').textContent=Math.round(hs).toLocaleString('pt-BR')+' h'; $('o-m').textContent=R(m); $('o-a').textContent=R(m*12);
+  const p=t<=3&&h*t<=60?PL[0]:t<=15?PL[1]:PL[2]; $('o-pl').textContent=p[0]; const liq=m-p[1];
+  $('o-r').textContent=liq<=0?'não se paga só com horas':Math.max(1,Math.ceil(p[2]/liq))+(Math.ceil(p[2]/liq)===1?' mês':' meses'); };
+ ['c-tec','c-h','c-hc','c-v','c-r'].forEach(i=>$(i).addEventListener('input',conta)); conta(); })();
+</script>
+<style>.quem{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;padding:34px;align-items:start}
+.q-sel{width:180px;height:180px;border-radius:50%;background:#052a3a;color:#ffd21f;display:grid;place-content:center;text-align:center;box-shadow:inset 0 0 0 8px #f5ad1b}
+.q-sel b{font:800 64px 'Barlow Condensed',sans-serif;line-height:1}.q-sel span{color:#fff;font-weight:700}
+.q-l{padding-left:20px;display:grid;gap:10px;margin-top:16px;color:#1d333b;font-size:17px}.q-f{margin-top:18px;font-weight:700;font-size:19px;color:#052a3a}
+@media(max-width:860px){.quem{grid-template-columns:minmax(0,1fr)}}</style>
+<a class="wa-f" href="https://wa.me/5553991394902?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20PWSAFETY%20e%20quero%20conhecer." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">💬 WhatsApp</a><style>.wa-f{position:fixed;right:18px;bottom:18px;z-index:60;background:#0b7a3a;color:#fff;font:700 17px Barlow,sans-serif;padding:14px 20px;border-radius:999px;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.3)}.wa-f:focus-visible{outline:3px solid #052a3a;outline-offset:3px}</style>
+</body>
+</html>
